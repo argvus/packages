@@ -42,7 +42,6 @@
     "community": "Community",
     "feedback": "Built for the open source community",
     "license": "Licensed under GPL-3.0",
-    "maintainer": "Maintained by William C. Canin",
     "channels": [
       [
         "Official channel",
@@ -101,7 +100,6 @@
     "community": "Comunidade",
     "feedback": "Feito para a comunidade open source",
     "license": "Licenciado sob GPL-3.0",
-    "maintainer": "Mantido por William C. Canin",
     "channels": [
       [
         "Canal oficial",
@@ -160,7 +158,6 @@
     "community": "Comunidad",
     "feedback": "Creado para la comunidad de código abierto",
     "license": "Con licencia GPL-3.0",
-    "maintainer": "Mantenido por William C. Canin",
     "channels": [
       [
         "Canal oficial",
@@ -219,7 +216,6 @@
     "community": "Communauté",
     "feedback": "Conçu pour la communauté open source",
     "license": "Sous licence GPL-3.0",
-    "maintainer": "Entretenu par William C. Canin",
     "channels": [
       [
         "Chaîne officielle",
@@ -278,7 +274,6 @@
     "community": "Comunità",
     "feedback": "Costruito per la comunità open source",
     "license": "Concesso in licenza con GPL-3.0",
-    "maintainer": "Mantenuto da William C. Canin",
     "channels": [
       [
         "Canale ufficiale",
@@ -337,7 +332,6 @@
     "community": "社区",
     "feedback": "为开源社区构建",
     "license": "根据 GPL-3.0 许可",
-    "maintainer": "由 William C. Canin 维护",
     "channels": [
       [
         "官方渠道",
@@ -396,7 +390,6 @@
     "community": "コミュニティ",
     "feedback": "オープンソース コミュニティ向けに構築",
     "license": "GPL-3.0 に基づいてライセンス供与",
-    "maintainer": "William C. Canin によって保守されています",
     "channels": [
       [
         "公式チャンネル",
@@ -455,7 +448,6 @@
     "community": "Gemeinschaft",
     "feedback": "Entwickelt für die Open-Source-Community",
     "license": "Lizenziert unter GPL-3.0",
-    "maintainer": "Verwaltet von William C. Canin",
     "channels": [
       [
         "Offizieller Kanal",
@@ -514,7 +506,6 @@
     "community": "Сообщество",
     "feedback": "Создан для сообщества открытого исходного кода.",
     "license": "Лицензия GPL-3.0.",
-    "maintainer": "Поддерживается Уильямом К. Канином.",
     "channels": [
       [
         "Официальный канал",
@@ -573,7 +564,6 @@
     "community": "커뮤니티",
     "feedback": "오픈 소스 커뮤니티를 위해 구축됨",
     "license": "GPL-3.0에 따라 라이선스가 부여됨",
-    "maintainer": "William C. Canin이 관리함",
     "channels": [
       [
         "공식 채널",
@@ -632,7 +622,6 @@
     "community": "समुदाय",
     "feedback": "मुक्त स्रोत समुदाय के लिए निर्मित",
     "license": "लाइसेंस प्राप्त GPL-3.0",
-    "maintainer": "विलियम सी. कैनिन द्वारा बनाए रखा गया",
     "channels": [
       [
         "आधिकारिक चैनल",
@@ -691,7 +680,6 @@
     "community": "المجتمع",
     "feedback": "بنيت لمجتمع مفتوح المصدر",
     "license": "مرخصة GPL-3.0",
-    "maintainer": "برعاية ويليام سي كانين",
     "channels": [
       [
         "القناة الرسمية",
@@ -750,7 +738,6 @@
     "community": "সম্প্রদায়",
     "feedback": "ওপেন সোর্স সম্প্রদায়ের জন্য নির্মিত",
     "license": "লাইসেন্সপ্রাপ্ত GPL-3.0",
-    "maintainer": "উইলিয়াম সি ক্যানিন দ্বারা রক্ষণাবেক্ষণ",
     "channels": [
       [
         "অফিসিয়াল চ্যানেল",
@@ -809,7 +796,6 @@
     "community": "Masyarakat",
     "feedback": "Dibangun untuk komunitas open source",
     "license": "Berlisensi GPL-3.0",
-    "maintainer": "Dikelola oleh William C. Canin",
     "channels": [
       [
         "Saluran resmi",
@@ -868,7 +854,6 @@
     "community": "برادری",
     "feedback": "اوپن سورس کمیونٹی کے لیے بنایا گیا ہے۔",
     "license": "لائسنس یافتہ GPL-3.0",
-    "maintainer": "ولیم سی کینن کے زیر انتظام",
     "channels": [
       [
         "آفیشل چینل",
@@ -927,7 +912,6 @@
     "community": "cộng đồng",
     "feedback": "Được xây dựng cho cộng đồng nguồn mở",
     "license": "Được cấp phép GPL-3.0",
-    "maintainer": "Được duy trì bởi William C. Canin",
     "channels": [
       [
         "Kênh chính thức",
@@ -986,7 +970,6 @@
     "community": "Topluluk",
     "feedback": "Açık kaynak topluluğu için tasarlandı",
     "license": "Lisanslı GPL-3.0",
-    "maintainer": "William C. Canin tarafından sürdürülmektedir",
     "channels": [
       [
         "Resmi kanal",

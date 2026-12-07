@@ -621,6 +621,18 @@ footer .brand-wordmark {
   text-decoration: none;
 }
 
+/* The artwork carries its own dark background, so it reads on both themes. */
+.footer-col > .orbitbits-logo {
+  display: inline-block;
+  margin-top: 18px;
+  line-height: 0;
+}
+
+.footer-meta .orbitbits-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .footer-meta a:hover,
 .footer-meta a:focus-visible {
   color: var(--lp-fg);

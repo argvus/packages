@@ -30,6 +30,9 @@ const pageUrl = Astro.url.href
 const githubOrgUrl = 'https://github.com/orgs/argvus'
 const logotypeUrl = `${base}brand/argvus-logo.svg`
 const argvusWordmarkUrl = `${base}brand/argvus-wordmark.svg`
+// The organization that owns and maintains ARGVUS.
+const orbitbitsUrl = 'https://orbitbits.com'
+const orbitbitsLogoUrl = `${base}brand/orbitbits.svg`
 const keywords =
   'argvus, argvus linux, hyprland, wayland, arch linux packages, pacman repository, argvus-appearance, argvus-greeter, argvus-session, argvus-removable-devices, signed packages, linux desktop'
 const contributionConfig = siteConfig.contributionLinks
@@ -174,6 +177,9 @@ const contributionEnabled = contributionConfig.enable
               <img class="brand-wordmark" src={argvusWordmarkUrl} alt="ARGVUS" width={178} height={20} />
             </a>
             <p data-footer-text="tagline">A modular desktop environment for Wayland and Arch Linux, built on Hyprland.</p>
+            <a class="orbitbits-logo" href={orbitbitsUrl} target="_blank" rel="noopener noreferrer">
+              <img src={orbitbitsLogoUrl} alt="OrbitBits" width={112} height={30} />
+            </a>
           </div>
           <div class="footer-col">
             <h4 data-footer-text="docs">Documentation</h4>
@@ -217,9 +223,8 @@ const contributionEnabled = contributionConfig.enable
           </div>
         </div>
         <div class="footer-meta">
-          <span>© {new Date().getFullYear()} ARGVUS</span><span aria-hidden="true">·</span>
-          <a href="https://github.com/argvus/argvus/blob/main/LICENSE" data-footer-text="license">Licensed under GPL-3.0</a><span aria-hidden="true">·</span>
-          <a href="https://github.com/williamcanin" target="_blank" rel="noopener noreferrer" data-footer-text="maintainer">Maintained by William C. Canin</a>
+          <span dir="ltr">© {new Date().getFullYear()} <a class="orbitbits-link" href={orbitbitsUrl} target="_blank" rel="noopener noreferrer">OrbitBits</a>.</span><span aria-hidden="true">·</span>
+          <a href="https://github.com/argvus/argvus/blob/main/LICENSE" data-footer-text="license">Licensed under GPL-3.0</a>
           <span class="footer-feedback" data-footer-text="feedback">Built for the open source community</span>
         </div>
       </div>
@@ -264,7 +269,6 @@ const contributionEnabled = contributionConfig.enable
           footerGlobalCommunity: 'Global community',
           footerBrazilCommunity: 'Brazilian community',
           footerLicense: 'Licensed under GPL-3.0',
-          footerMaintainer: 'Maintained by William C. Canin',
           navMenu: 'Menu',
           themeAria: 'Change theme',
           languageAria: 'Change language',
@@ -305,7 +309,6 @@ const contributionEnabled = contributionConfig.enable
           footerGlobalCommunity: 'Comunidade global',
           footerBrazilCommunity: 'Comunidade brasileira',
           footerLicense: 'Licenciado sob GPL-3.0',
-          footerMaintainer: 'Mantido por William C. Canin',
           navMenu: 'Menu',
           themeAria: 'Alterar tema',
           languageAria: 'Alterar idioma',
