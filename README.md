@@ -8,6 +8,8 @@ https://argvus.github.io/packages/
 
 The repository stores package files under `public/` and builds browsable indexes with Astro.
 
+> **Note:** This repository is frozen. Its packages are signed with the old ARGVUS key (fingerprint `D184 1B51 1196 2DF1 EA31  249F 3B2A 7830 46E0 6762`). Current ARGVUS packages are published at https://packages.orbitbits.com and signed with the OrbitBits key. See the install guide at https://argvus.orbitbits.com/docs/getting-started/installation/install/
+
 ## Package Architecture
 
 `argvus` contains the main Argvus desktop defaults under `/usr/share/argvus`
@@ -73,6 +75,8 @@ control.
 
 ## Arch Linux
 
+The commands below apply only to this frozen repository.
+
 ```sh
 curl -fsSLo /tmp/argvus.gpg https://argvus.github.io/packages/arch/argvus.gpg
 sudo pacman-key --add /tmp/argvus.gpg
@@ -89,6 +93,20 @@ Server = https://argvus.github.io/packages/arch/$arch
 SigLevel = Required TrustedOnly
 Server = https://argvus.github.io/packages/arch/extras/$arch
 ```
+
+To install current ARGVUS packages:
+
+```sh
+curl -fsSLo /tmp/orbitbits.gpg https://packages.orbitbits.com/keys/orbitbits.gpg
+sudo pacman-key --add /tmp/orbitbits.gpg
+pacman-key --finger DE28149E82A46E5182C42E716FC4906130203368
+sudo pacman-key --lsign-key DE28149E82A46E5182C42E716FC4906130203368
+curl -fsSL https://packages.orbitbits.com/arch/orbitbits.conf \
+  | sudo tee /etc/pacman.d/orbitbits.conf
+echo "Include = /etc/pacman.d/orbitbits.conf" | sudo tee -a /etc/pacman.conf
+```
+
+Check that the fingerprint printed by `pacman-key --finger` is the OrbitBits one before signing.
 
 ## Documentation
 
